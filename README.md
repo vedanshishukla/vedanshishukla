@@ -16,7 +16,7 @@ I'm a Software Developer from India, passionate about building user-friendly web
 - 🔌 Experience with REST APIs, debugging, UI optimization, and responsive interfaces
 - 🤖 Interested in Artificial Intelligence, Machine Learning, and Generative AI
 - 🌱 Continuously learning and improving my development skills
-- 📧 Reach me at: **vedanshishukla102@gmail.com**
+- 📧 Reach me at: **vedanshishukla102@gmail.com** OR **vedanshishukla108@gmail.com**
 
 ---
 
