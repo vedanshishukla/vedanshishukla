@@ -1,68 +1,132 @@
-<h1 align="center" style="color: #0077ff; text-shadow: 2px 2px 5px #87CEFA;">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Vedanshi+Shukla!;Welcome+to+My+Profile!" />
+# Hi there! 👋 I'm Vedanshi Shukla
+
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=30&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Hi+There!+👋;I'm+Vedanshi+Shukla;Associate+Software+Developer;Frontend+Developer+💻" />
 </h1>
 
-# 👩‍💻 About Me
-I'm **Vedanshi Shukla**, a passionate tech enthusiast and aspiring software engineer from India. I enjoy working on innovative projects and leveraging technology to create impactful solutions.
-
-- 🔭 Currently working on: **AI-Powered Image Synthesis (ImagiGen)**
-- 🌱 Learning: Advanced AI, GANs, and Business Analytics
-- 💡 Interests: Data Science, Generative AI, and Creative Designing
-- 💬 Ask me about: Python, AI/ML, GANs, or Social Media Strategies
-- 📧 Reach me: [vedanshishukla102@gmail.com](mailto:vedanshishukla102@gmail.com)
-- 🎨 Fun Fact: I combine tech with creativity to design unique social media content
-
----
-
-## 🛠️ My Skills
-
-### **Programming Languages**
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
-
-### **AI/ML & Data Science**
-![Machine Learning](https://img.shields.io/badge/-Machine%20Learning-007ACC?style=flat-square&logo=tensorflow&logoColor=white)
-![Generative AI](https://img.shields.io/badge/-Generative%20AI-E34F26?style=flat-square&logo=ai&logoColor=white)
-![Data Science](https://img.shields.io/badge/-Data%20Science-4CAF50?style=flat-square&logo=data-science&logoColor=white)
-![IBM Watson](https://img.shields.io/badge/-IBM%20Watson-0530AD?style=flat-square&logo=ibm&logoColor=white)
-
-### **Tools & Frameworks**
-![Hadoop](https://img.shields.io/badge/-Hadoop-66CCFF?style=flat-square&logo=apache-hadoop&logoColor=white)
-![Jira](https://img.shields.io/badge/-Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-CC2927?style=flat-square&logo=Microsoft-SQL-Server&logoColor=white)
-
-### **Creative Design**
-- Social Media Posts
-- Invitations & Promotions
-- Captions & Hashtags
-
----
-
-## 🌟 Featured Projects
-
-### **1. Quiz App** (Java Development Internship at Innobyte Services)
-- **Description:** Created a quiz application during my internship.
-- **Key Technologies:** Java, Android Development
-
-### **2. Draw-to-Solve Math App**
-- **Description:** Allows users to draw or write math problems, solved with Gemini chatbot integration.
-- **Key Technologies:** Python, AI, and Gemini API
-
-### **3. Social Media Post Designs**
-- **Description:** Designed engaging Instagram and promotional posts for diverse industries.
-
----
-###🔗 Connect With Me
-<p align="center"> <a href="https://www.linkedin.com/in/vedanshi-shukla/" target="_blank"> <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"> </a> <a href="mailto:vedanshishukla102@gmail.com" target="_blank"> <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"> </a> <a href="https://github.com/VedanshiShukla" target="_blank"> <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"> </a> </p>
-
-## 🎨 Fun Animations & Interests
 <p align="center">
-  <img src="https://media.giphy.com/media/l3vR85PnGsBwu1PFK/giphy.gif" width="200" height="200" />
-  <img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="200" height="200" />
-  <img src="https://media.giphy.com/media/3o6Zt6ML6BklcajjsA/giphy.gif" width="200" height="200" />
+  <b>Associate Software Developer | Frontend Development | AI/ML Enthusiast</b>
+</p>
+
+I'm a Software Developer from India, passionate about building user-friendly web applications and exploring emerging technologies. I enjoy turning ideas into practical solutions through clean code, creative problem-solving, and continuous learning.
+
+- 💼 Currently working as an **Associate Software Developer**
+- 💻 Working primarily with **Angular, TypeScript, JavaScript, HTML and CSS**
+- ⚛️ Exploring **React.js and modern frontend development**
+- 🔌 Experience with REST APIs, debugging, UI optimization, and responsive interfaces
+- 🤖 Interested in Artificial Intelligence, Machine Learning, and Generative AI
+- 🌱 Continuously learning and improving my development skills
+- 📧 Reach me at: **vedanshishukla102@gmail.com**
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### Frontend Development
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Backend, APIs & Database
+
+![REST API](https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### AI/ML & Data Science
+
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-007ACC?style=for-the-badge)
+![Generative AI](https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+### Tools & Technologies
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 💼 Professional Experience
+
+### Associate Software Developer
+
+- Developing and enhancing frontend features using Angular, TypeScript, JavaScript, HTML, and CSS.
+- Implementing new UI flows and improving existing application functionality.
+- Integrating REST APIs and handling application data.
+- Working on UI optimization, debugging, and responsive interfaces.
+- Collaborating with team members using Git, GitHub, Jira, and Agile practices.
+
+---
+
+## 🚀 Featured Projects
+
+### 1. ImagiGen – AI-Powered Fashion Image Synthesis
+
+- Developed an AI-powered fashion image generation application.
+- Integrated large language models for prompt generation and enhancement.
+- Explored image generation using FLUX.1 and Stable Diffusion 3.
+- Built an interactive interface using Streamlit.
+- **Technologies:** Python, Streamlit, Generative AI, Hugging Face, MongoDB.
+
+### 2. Math Gesture – Draw-to-Solve Math Application
+
+- Built an interactive application that allows users to draw mathematical expressions using hand gestures.
+- Integrated Gemini AI to interpret and solve mathematical problems.
+- Implemented hand tracking and gesture recognition.
+- **Technologies:** Python, Streamlit, OpenCV, cvzone, Gemini API.
+
+### 3. Quiz Application – Java Development Internship
+
+- Developed a Java-based quiz application with login, instructions, and quiz screens.
+- Implemented a 10-question quiz with a 15-second timer for each question.
+- Organized the application using Java packages.
+- **Technologies:** Java, Java Swing.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=VedanshiShukla&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VedanshiShukla&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+---
+
+## 🤝 Let's Connect!
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/vedanshi-shukla/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:vedanshishukla102@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/VedanshiShukla">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=22&center=true&vCenter=true&width=600&height=50&lines=Building+Ideas+Into+Reality+💻;Learning+Something+New+Every+Day+🚀;Code.+Create.+Innovate.+✨" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=24&center=true&vCenter=true&width=600&height=50&lines=Tech+Innovator+💻;AI+Enthusiast+🤖;Creative+Designer+🎨;Always+Exploring+🚀" />
+  ⭐ Thanks for visiting my profile!
 </p>
